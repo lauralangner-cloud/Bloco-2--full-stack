@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cardápio</title>
+</head>
+<body>
+
+    <h1>Cardápio</h1>
+
+    <a href="cadastro.html">Cadastrar prato</a>
+
+    <br><br>
+
+    <label for="filtroCategoria">Categoria:</label>
+
+    <select id="filtroCategoria">
+        <option value="">Todas as categorias</option>
+    </select>
+
+    <br><br>
+
+    <label for="filtroDisponivel">Disponibilidade:</label>
+
+    <select id="filtroDisponivel">
+        <option value="">Todos</option>
+        <option value="true">Disponíveis</option>
+        <option value="false">Indisponíveis</option>
+    </select>
+
+    <br><br>
+
+    <div id="listaPratos"></div>
+
+    <script src="js/lista.js"></script>
+
+</body>
+</html>
